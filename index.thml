@@ -14,7 +14,7 @@
   <!-- เปลี่ยน YOUR_WEB_APP_URL เป็น URL ที่ลงท้ายด้วย /exec จาก Deploy ของ Apps Script -->
   <iframe
     id="rcaApp"
-    src="https://script.google.com/macros/s/AKfycby0eKOtTXWqqQWYG2L19aRmVU6INAXjO8TRn9-l37MRE6Vywb-XPTY_fry__p3CxfPhbw/exec?embed=1"
+    src="https://script.google.com/macros/s/AKfycbx5HfoGQnrdH3yonwxmH01JmCQQaUr3K6yqlDDMv81VD4GIdSRTHWlU3xKJ7zAddypRGw/exec"
     title="แบบทดสอบวิชา FMEA"
     loading="eager"
     allow="clipboard-write"
